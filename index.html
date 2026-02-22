@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Love Paradise - For Lovers</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-hearts"></div>
+    
+    <nav class="navbar">
+        <div class="nav-content">
+            <h1 class="logo">💕 Love Paradise</h1>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#moments">Moments</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#messages">Messages</a></li>
+                <li><a href="https://www.instagram.com/silentkiller_sai1?igsh=dHBzeXFqNG8zODVk">Sai</a></li>
+                <li><a href="https://www.instagram.com/_kusuma20219?igsh=MTVlanQ2bmVlaWxycw==">Kusuma</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Love is Everything ❤️</h1>
+            <p class="hero-subtitle">Tadi Kanaka Durga Sai Yesu</p>
+            <button class="btn btn-primary" onclick="celebrateLove()">Celebrate Love ✨</button>
+        </div>
+    </section>
+
+    <section id="moments" class="moments">
+        <h2>Special Moments 🌹</h2>
+        <div class="moments-container">
+            <div class="moment-card">
+                <div class="moment-icon">💑</div>
+                <h3>Together</h3>
+                <p>Share beautiful moments with your special someone</p>
+            </div>
+            <div class="moment-card">
+                <div class="moment-icon">💋</div>
+                <h3>Affection</h3>
+                <p>Express your love and care every single day</p>
+            </div>
+            <div class="moment-card">
+                <div class="moment-icon">🌹</div>
+                <h3>Romance</h3>
+                <p>Create unforgettable romantic memories together</p>
+            </div>
+            <div class="moment-card">
+                <div class="moment-icon">💍</div>
+                <h3>Forever</h3>
+                <p>Build a lifetime of happiness and love</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="gallery">
+        <h2>Love Gallery 📸</h2>
+        <div class="gallery-container">
+            <div class="gallery-item" style="background: linear-gradient(135deg, #ff69b4, #ff1493);">
+                <span class="love-symbol">💕</span>
+                <p>Endless Love</p>
+            </div>
+            <div class="gallery-item" style="background: linear-gradient(135deg, #ff6b9d, #ff1744);">
+                <span class="love-symbol">💖</span>
+                <p>True Love</p>
+            </div>
+            <div class="gallery-item" style="background: linear-gradient(135deg, #ff4081, #e91e63);">
+                <span class="love-symbol">💗</span>
+                <p>Pure Love</p>
+            </div>
+            <div class="gallery-item" style="background: linear-gradient(135deg, #ff6090, #ff5a5f);">
+                <span class="love-symbol">💓</span>
+                <p>Growing Love</p>
+            </div>
+            <div class="gallery-item" style="background: linear-gradient(135deg, #ff60a8, #ff4081);">
+                <span class="love-symbol">💝</span>
+                <p>Gift of Love</p>
+            </div>
+            <div class="gallery-item" style="background: linear-gradient(135deg, #ff5a7a, #e91e63);">
+                <span class="love-symbol">💞</span>
+                <p>Connected Hearts</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="messages" class="messages">
+        <h2>Love Messages 💌</h2>
+        <div class="message-box">
+            <textarea id="messageInput" placeholder="Write a love message..."></textarea>
+            <button class="btn btn-secondary" onclick="sendMessage()">Send Message 💌</button>
+        </div>
+        <div class="message-display">
+            <div id="messagesList" class="messages-list"></div>
+        </div>
+    </section>
+
+    <section class="love-quotes">
+        <h2>Love Quotes ✨</h2>
+        <div class="quote-container">
+            <p id="quote-text" class="quote-text">"Love is not just looking at each other, it's looking in the same direction."</p>
+            <p id="quote-author" class="quote-author">- Unknown</p>
+            <button class="btn btn-small" onclick="getNewQuote()">Get Random Quote 💭</button>
+        </div>
+    </section>
+
+    <div class="floating-hearts"></div>
+
+    <footer>
+        <p>💕 Made with Love 💕 © 2026 Love Paradise</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
